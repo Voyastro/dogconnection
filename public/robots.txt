@@ -1,0 +1,11 @@
+# DogConnection - Robots.txt
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /admin-setup
+Disallow: /admin-login
+
+# Sitemap
+Sitemap: https://dogconnection.fr/sitemap.xml
